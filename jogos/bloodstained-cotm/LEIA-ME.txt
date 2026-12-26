@@ -1,0 +1,26 @@
+Bloodstained: Curse of the Moon - Tradução para português do Brasil {VERSAO}
+
+Precisa do jogo original da Steam, versão 1.1.2. Nenhum arquivo do jogo vem neste pacote.
+
+WINDOWS
+1. Feche o jogo.
+2. Abra bloodstained-cotm-ptbr-windows.exe e clique em "Instalar tradução".
+   Se o Windows mostrar um aviso azul: "Mais informações" > "Executar assim mesmo".
+   (O aviso aparece porque o programa não tem assinatura paga.)
+
+LINUX E STEAM DECK
+1. Feche o jogo.
+2. Extraia o pacote e abra bloodstained-cotm-ptbr-linux com dois cliques.
+   Se não abrir, no terminal: ./bloodstained-cotm-ptbr-linux --instalar
+
+NO JOGO
+O português entra no lugar do inglês. Se o jogo estiver em japonês, troque o idioma nas opções.
+
+Tradução de fã, grátis e feita com apoio de inteligência artificial.
+Sem vínculo com a INTI CREATES nem com a ArtPlay.
+
+PARA VOLTAR AO ORIGINAL
+Abra o instalador de novo e escolha "Remover tradução".
+Os originais ficam guardados na pasta do jogo, em traducao-ptbr-originais.
+
+Se a Steam atualizar ou verificar os arquivos, a tradução pode sair: é só instalar de novo.

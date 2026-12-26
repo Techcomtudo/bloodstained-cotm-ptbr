@@ -1,0 +1,1389 @@
+{
+ "055841fe:db0c8972": {
+  "pt": "<emoji/Decide> Mudar <emoji/Cancel> Confirmar e voltar <emoji/Start> Restaurar padrão"
+ },
+ "055841fe:a0e78c3d": {
+  "pt": "<emoji/Decide> Mudar <emoji/Cancel> Confirmar e voltar <emoji/Start> Restaurar padrão"
+ },
+ "055841fe:20fb7124": {
+  "pt": "Aperte o botão que deseja atribuir."
+ },
+ "055841fe:ed05256f": {
+  "pt": "Permite usar subarmas com ↑＋ATACAR"
+ },
+ "055841fe:8f468bcf": {
+  "pt": "Permite avançar com dois toques para o lado"
+ },
+ "055841fe:c33753aa": {
+  "pt": "<emoji/Decide> Mudar <emoji/Cancel> Confirmar e voltar <emoji/Start> Restaurar padrão"
+ },
+ "055841fe:c0eb3395": {
+  "pt": "<emoji/Decide> Mudar <emoji/Cancel> Confirmar e voltar <emoji/Start> Restaurar padrão"
+ },
+ "055841fe:1bb369d8": {
+  "pt": "<emoji/Decide> Mudar <emoji/Cancel> Confirmar e voltar <emoji/Start> Restaurar padrão"
+ },
+ "055841fe:0f437a8b": {
+  "pt": "<emoji/Decide> Mudar <emoji/Cancel> Confirmar e voltar <emoji/Start> Restaurar padrão"
+ },
+ "122d8ea2:d5a36098": {
+  "pt": "<emoji/Decide> Recomeçar do início da fase."
+ },
+ "122d8ea2:30b7f84d": {
+  "pt": "<emoji/Decide> Mudar para CASUAL e voltar ao jogo."
+ },
+ "122d8ea2:0d01c0e3": {
+  "pt": "<emoji/Decide> Salvar e voltar à tela de título."
+ },
+ "122d8ea2:7c63448b": {
+  "pt": "Deseja mudar para\no estilo CASUAL?\n\n*O estilo pode ser mudado\nao carregar um save"
+ },
+ "122d8ea2:18d2317b": {
+  "pt": "<emoji/Decide> Confirmar"
+ },
+ "1bfe6e6c:b7c55c8a": {
+  "pt": "BOTÃO A：\nPULAR"
+ },
+ "1bfe6e6c:cf54761b": {
+  "pt": "BOTÃO B："
+ },
+ "1bfe6e6c:d5a0a891": {
+  "pt": "BOTÃO X：\nATACAR"
+ },
+ "1bfe6e6c:ed2fc222": {
+  "pt": "BOTÃO Y：\nSUBARMA"
+ },
+ "1bfe6e6c:18763386": {
+  "pt": "BOTÃO LB：\nPERSONAGEM ANTERIOR"
+ },
+ "1bfe6e6c:f35cb0b4": {
+  "pt": "BOTÃO RB：\nPERSONAGEM SEGUINTE"
+ },
+ "1bfe6e6c:30054d17": {
+  "pt": "GATILHO L："
+ },
+ "1bfe6e6c:0aebca45": {
+  "pt": "GATILHO R："
+ },
+ "1bfe6e6c:bdc70027": {
+  "pt": "BOTÃO START：\nPAUSA"
+ },
+ "1bfe6e6c:bb2407da": {
+  "pt": "BOTÃO CIMA：\nCIMA"
+ },
+ "1bfe6e6c:3c1ecafd": {
+  "pt": "BOTÃO BAIXO：\nBAIXO"
+ },
+ "1bfe6e6c:b36c0fa4": {
+  "pt": "BOTÃO ESQUERDA：\nESQUERDA"
+ },
+ "1bfe6e6c:0eb1c9e3": {
+  "pt": "BOTÃO DIREITA：\nDIREITA"
+ },
+ "1bfe6e6c:e8102a93": {
+  "pt": "ANALÓGICO ESQ.（CIMA）：\nCIMA"
+ },
+ "1bfe6e6c:ea735c1e": {
+  "pt": "ANALÓGICO ESQ.（BAIXO）：\nBAIXO"
+ },
+ "1bfe6e6c:61c0a0c5": {
+  "pt": "ANALÓGICO ESQ.（ESQUERDA）：\nESQUERDA"
+ },
+ "1bfe6e6c:1345b910": {
+  "pt": "ANALÓGICO ESQ.（DIREITA）：\nDIREITA"
+ },
+ "1bfe6e6c:b0c9399e": {
+  "pt": "Aperte o botão que deseja atribuir."
+ },
+ "1bfe6e6c:b0572a43": {
+  "pt": "Enter: Pular   Backspace: Voltar um   Esc: Cancelar"
+ },
+ "208b1e0c:a50d2a7d": {
+  "pt": "<emoji/Decide> Confirmar <emoji/Cancel> / <emoji/Start> Voltar ao jogo"
+ },
+ "208b1e0c:30f83fc1": {
+  "pt": "<emoji/Decide> Confirmar <emoji/Cancel> / <emoji/Start> Voltar ao jogo   Ativar a MALDIÇÃO DA LUA"
+ },
+ "208b1e0c:fb2f62ee": {
+  "pt": "<emoji/Decide> Confirmar <emoji/Cancel> / <emoji/Start> Voltar ao jogo    Voltar ao título"
+ },
+ "208b1e0c:4a1fe89f": {
+  "pt": "Se você se arrepende de um erro terrível\ncometido no passado,\na maldição da lua pode desfazer o tempo\ne lhe dar a chance de recomeçar."
+ },
+ "208b1e0c:728399d1": {
+  "pt": "Com esta habilidade, você volta\na fases que já concluiu."
+ },
+ "208b1e0c:283dc220": {
+  "pt": "<emoji/Decide> Avançar"
+ },
+ "208b1e0c:260c300c": {
+  "pt": "Deseja voltar à tela de título?\n\n*O progresso nesta fase será perdido,\nmas os itens de melhoria que você\ncoletou serão salvos."
+ },
+ "208b1e0c:eaf56976": {
+  "pt": "FASE 01"
+ },
+ "208b1e0c:02848307": {
+  "pt": "FASE 02"
+ },
+ "208b1e0c:1a139c98": {
+  "pt": "FASE 03"
+ },
+ "208b1e0c:31a2b629": {
+  "pt": "FASE 04"
+ },
+ "208b1e0c:4931cfba": {
+  "pt": "FASE 05"
+ },
+ "208b1e0c:60c0e94b": {
+  "pt": "FASE 06"
+ },
+ "208b1e0c:785002dc": {
+  "pt": "FASE 07"
+ },
+ "208b1e0c:30de2a1f": {
+  "pt": "FASE FINAL"
+ },
+ "208b1e0c:626d80ea": {
+  "pt": "Tentação do Luar"
+ },
+ "208b1e0c:79fc9a7b": {
+  "pt": "Inferno Gélido"
+ },
+ "208b1e0c:918bb40c": {
+  "pt": "Vazio Resplandecente"
+ },
+ "208b1e0c:a91acd9d": {
+  "pt": "Blasfêmia contra os Céus"
+ },
+ "208b1e0c:c0a9e72e": {
+  "pt": "Rasgar a Noite"
+ },
+ "208b1e0c:d83900bf": {
+  "pt": "Tragédia do Massacre"
+ },
+ "208b1e0c:efc81a50": {
+  "pt": "Profanador de Tabus"
+ },
+ "208b1e0c:d5b2fc15": {
+  "pt": "Fender a Lua"
+ },
+ "208b1e0c:ed4215a6": {
+  "pt": "Amaldiçoar a Lua"
+ },
+ "208b1e0c:1ee64d72": {
+  "pt": "Réquiem da Lua Caída"
+ },
+ "208b1e0c:84516bf5": {
+  "pt": "<emoji/Decide> Confirmar <emoji/Cancel> Cancelar    Escolha para onde voltar."
+ },
+ "208b1e0c:a52051fd": {
+  "pt": "Depois de voltar no tempo, não há retorno.\n\nItens obtidos desde o ponto escolhido serão\nperdidos, e demônios derrotados reviverão.\n\nHá algum ponto ao qual deseja voltar?"
+ },
+ "208b1e0c:936c089f": {
+  "pt": "Depois de voltar no tempo, não há retorno.\n\nItens obtidos desde o ponto escolhido serão\nperdidos, e as fases terão de ser refeitas.\n\nDeseja voltar no tempo?"
+ },
+ "27bd0045:449a7cbc": {
+  "pt": "Este jogo não pode ser executado\ndevido ao bloqueio de região."
+ },
+ "27bd0045:eb9a5118": {
+  "pt": "O jogo fará agora\na configuração inicial."
+ },
+ "27bd0045:91c66b93": {
+  "pt": "Fazendo a configuração inicial.\nAguarde um momento.\n\n※Não desligue o\naparelho!"
+ },
+ "27bd0045:e9a0a1d4": {
+  "pt": "A configuração inicial falhou.\n\nVerifique se há espaço livre\npara salvar os dados\ne tente de novo."
+ },
+ "27bd0045:b27db778": {
+  "pt": "Deseja iniciar o jogo\nsem criar um save?"
+ },
+ "27bd0045:9ff43817": {
+  "pt": "Este save está\ncorrompido.\nEle será apagado,\ne a configuração inicial\nserá feita de novo.\n\n※Todo o progresso salvo\naté aqui será perdido."
+ },
+ "27bd0045:ba8fac0f": {
+  "pt": "Este jogo salva seu progresso\nautomaticamente em certos momentos.\n\nNão feche o jogo nem\ndesligue o aparelho enquanto\no símbolo de salvamento estiver\nvisível no canto inferior direito\nda tela."
+ },
+ "27bd0045:ae38aff6": {
+  "pt": "Há uma nova atualização.\n\nBaixe a atualização mais\nrecente e reinicie o jogo."
+ },
+ "27bd0045:b827e7e5": {
+  "pt": "Sem iniciar a sessão,\no progresso não será salvo."
+ },
+ "2f493b61:a50d2a7d": {
+  "pt": "<emoji/Decide> Confirmar <emoji/Cancel> / <emoji/Start> Voltar ao jogo"
+ },
+ "2f493b61:30f83fc1": {
+  "pt": "<emoji/Decide> Confirmar <emoji/Cancel> / <emoji/Start> Voltar ao jogo   Ativar a MALDIÇÃO DA LUA"
+ },
+ "2f493b61:fb2f62ee": {
+  "pt": "<emoji/Decide> Confirmar <emoji/Cancel> / <emoji/Start> Voltar ao jogo    Voltar ao título"
+ },
+ "2f493b61:4a1fe89f": {
+  "pt": "Se você se arrepende de um erro terrível\ncometido no passado,\na maldição da lua pode desfazer o tempo\ne lhe dar a chance de recomeçar."
+ },
+ "2f493b61:728399d1": {
+  "pt": "Com esta habilidade, você volta\na fases que já concluiu."
+ },
+ "2f493b61:283dc220": {
+  "pt": "<emoji/Decide> Avançar"
+ },
+ "2f493b61:260c300c": {
+  "pt": "Deseja voltar à tela de título?\n\n*O progresso nesta fase será perdido,\nmas os itens de melhoria que você\ncoletou serão salvos."
+ },
+ "2f493b61:eaf56976": {
+  "pt": "FASE 01"
+ },
+ "2f493b61:02848307": {
+  "pt": "FASE 02"
+ },
+ "2f493b61:1a139c98": {
+  "pt": "FASE 03"
+ },
+ "2f493b61:31a2b629": {
+  "pt": "FASE 04"
+ },
+ "2f493b61:4931cfba": {
+  "pt": "FASE 05"
+ },
+ "2f493b61:60c0e94b": {
+  "pt": "FASE 06"
+ },
+ "2f493b61:785002dc": {
+  "pt": "FASE 07"
+ },
+ "2f493b61:30de2a1f": {
+  "pt": "FASE FINAL"
+ },
+ "2f493b61:626d80ea": {
+  "pt": "Tentação do Luar"
+ },
+ "2f493b61:79fc9a7b": {
+  "pt": "Inferno Gélido"
+ },
+ "2f493b61:918bb40c": {
+  "pt": "Vazio Resplandecente"
+ },
+ "2f493b61:a91acd9d": {
+  "pt": "Blasfêmia contra os Céus"
+ },
+ "2f493b61:c0a9e72e": {
+  "pt": "Rasgar a Noite"
+ },
+ "2f493b61:d83900bf": {
+  "pt": "Tragédia do Massacre"
+ },
+ "2f493b61:efc81a50": {
+  "pt": "Profanador de Tabus"
+ },
+ "2f493b61:d5b2fc15": {
+  "pt": "Fender a Lua"
+ },
+ "2f493b61:ed4215a6": {
+  "pt": "Amaldiçoar a Lua"
+ },
+ "2f493b61:1ee64d72": {
+  "pt": "Réquiem da Lua Caída"
+ },
+ "2f493b61:84516bf5": {
+  "pt": "<emoji/Decide> Confirmar <emoji/Cancel> Cancelar    Escolha para onde voltar."
+ },
+ "2f493b61:a52051fd": {
+  "pt": "Depois de voltar no tempo, não há retorno.\n\nItens obtidos desde o ponto escolhido serão\nperdidos, e demônios derrotados reviverão.\n\nHá algum ponto ao qual deseja voltar?"
+ },
+ "2f493b61:936c089f": {
+  "pt": "Depois de voltar no tempo, não há retorno.\n\nItens obtidos desde o ponto escolhido serão\nperdidos, e as fases terão de ser refeitas.\n\nDeseja voltar no tempo?"
+ },
+ "39b9333c:7dd895cb": {
+  "pt": "<emoji/Decide>/ENTER Mudar <emoji/Cancel>/ESC Confirmar e voltar <emoji/Start>/P Restaurar padrão"
+ },
+ "39b9333c:4b05aec2": {
+  "pt": "ESC: Cancelar  　Aperte o botão que deseja atribuir."
+ },
+ "39b9333c:ed05256f": {
+  "pt": "Permite usar subarmas com ↑＋ATACAR"
+ },
+ "39b9333c:8f468bcf": {
+  "pt": "Permite avançar com dois toques para o lado"
+ },
+ "39b9333c:23f8a5e3": {
+  "pt": "btn01/ENTER Mudar <emoji/Cancel>/ESC Confirmar e voltar <emoji/Start>/P Restaurar padrão"
+ },
+ "39b9333c:e467f164": {
+  "pt": "btn01/ENTER Mudar <emoji/Cancel>/ESC Confirmar e voltar <emoji/Start>/P Restaurar padrão"
+ },
+ "5eec72c8:1114e036": {
+  "pt": "Sim"
+ },
+ "5eec72c8:beaa2c96": {
+  "pt": "Não"
+ },
+ "6a538755:2641398f": {
+  "pt": "JOGADOR 1"
+ },
+ "6a538755:3dd05320": {
+  "pt": "JOGADOR 2"
+ },
+ "6a538755:555f6cb1": {
+  "pt": "JOGADOR 3"
+ },
+ "6a538755:6cee8642": {
+  "pt": "JOGADOR 4"
+ },
+ "6a538755:847d9fd3": {
+  "pt": "JOGADOR 5"
+ },
+ "6a538755:9c0cb964": {
+  "pt": "JOGADOR 6"
+ },
+ "6a538755:b39bd2f5": {
+  "pt": "JOGADOR 7"
+ },
+ "6a538755:cb2aec86": {
+  "pt": "JOGADOR 8"
+ },
+ "6a538755:da6f2ca1": {
+  "pt": "<emoji/Decide> Confirmar <emoji/Cancel> Voltar à tela de título"
+ },
+ "6a538755:5410614a": {
+  "pt": "Termine o jogo sob certas condições para liberar este modo."
+ },
+ "6a538755:d13af5f4": {
+  "pt": "Termine o jogo sob certas condições para liberar este modo."
+ },
+ "6a538755:8519dc33": {
+  "pt": "Derrote as trevas com todos os aliados para liberar este modo."
+ },
+ "6a538755:83cd8be5": {
+  "pt": "Deixe as trevas consumirem você e sacrifique todas as almas para liberar este modo."
+ },
+ "6a538755:bbc7b691": {
+  "pt": "Para salvar Zangetsu, que caiu nas trevas, seus aliados partem mais uma vez."
+ },
+ "6a538755:b298d8eb": {
+  "pt": "Não resta ninguém capaz de enfrentar Zangetsu, o verdadeiro senhor da noite."
+ },
+ "6a538755:01d750cf": {
+  "pt": "Para quem busca um desafio à moda antiga."
+ },
+ "6a538755:e41f696f": {
+  "pt": "Um estilo tranquilo. As vidas são ilimitadas, e sofrer dano não empurra você para trás. Não há penalidade por escolher este estilo."
+ },
+ "6a538755:291c8c94": {
+  "pt": "Escolha o save a copiar."
+ },
+ "6a538755:8e057e8f": {
+  "pt": "Escolha o destino da cópia."
+ },
+ "6a538755:fadc81e0": {
+  "pt": "Deseja sobrescrever este save?\n\nOs dados sobrescritos não voltam."
+ },
+ "6a538755:238d1499": {
+  "pt": "Escolha o save a apagar."
+ },
+ "6a538755:f879bb8c": {
+  "pt": "Deseja apagar este save?\n\nOs dados apagados não voltam."
+ },
+ "6e253831:663a9cbe": {
+  "pt": "MODO PESADELO liberado!"
+ },
+ "6e253831:b81d4d24": {
+  "pt": "MODO SUPREMO liberado!"
+ },
+ "6e253831:e04d32c7": {
+  "pt": "MODO SÓ CHEFES liberado!"
+ },
+ "ad3cd8a3:db0c8972": {
+  "pt": "<emoji/Decide> Mudar <emoji/Cancel> Confirmar e voltar <emoji/Start> Restaurar padrão"
+ },
+ "ad3cd8a3:a0e78c3d": {
+  "pt": "<emoji/Decide> Mudar <emoji/Cancel> Confirmar e voltar <emoji/Start> Restaurar padrão"
+ },
+ "ad3cd8a3:20fb7124": {
+  "pt": "Aperte o botão que deseja atribuir."
+ },
+ "ad3cd8a3:ed05256f": {
+  "pt": "Permite usar subarmas com ↑＋ATACAR"
+ },
+ "ad3cd8a3:8f468bcf": {
+  "pt": "Permite avançar com dois toques para o lado"
+ },
+ "ad3cd8a3:c33753aa": {
+  "pt": "<emoji/Decide> Mudar <emoji/Cancel> Confirmar e voltar <emoji/Start> Restaurar padrão"
+ },
+ "ad3cd8a3:c0eb3395": {
+  "pt": "<emoji/Decide> Mudar <emoji/Cancel> Confirmar e voltar <emoji/Start> Restaurar padrão"
+ },
+ "ad3cd8a3:1bb369d8": {
+  "pt": "<emoji/Decide> Mudar <emoji/Cancel> Confirmar e voltar <emoji/Start> Restaurar padrão"
+ },
+ "ad3cd8a3:0f437a8b": {
+  "pt": "<emoji/Decide> Mudar <emoji/Cancel> Confirmar e voltar <emoji/Start> Restaurar padrão"
+ },
+ "ad3cd8a3:41931ad4": {
+  "pt": "ENTER Mudar　ESC Confirmar e voltar　P Restaurar padrão"
+ },
+ "ad3cd8a3:f12d3743": {
+  "pt": "ESC: Cancelar  　Aperte a tecla que deseja atribuir."
+ },
+ "ad3cd8a3:7dd895cb": {
+  "pt": "<emoji/Decide>/ENTER Mudar <emoji/Cancel>/ESC Confirmar e voltar <emoji/Start>/P Restaurar padrão"
+ },
+ "ad3cd8a3:4b05aec2": {
+  "pt": "ESC: Cancelar  　Aperte o botão que deseja atribuir."
+ },
+ "ad3cd8a3:23f8a5e3": {
+  "pt": "btn01/ENTER Mudar <emoji/Cancel>/ESC Confirmar e voltar <emoji/Start>/P Restaurar padrão"
+ },
+ "ad3cd8a3:e467f164": {
+  "pt": "btn01/ENTER Mudar <emoji/Cancel>/ESC Confirmar e voltar <emoji/Start>/P Restaurar padrão"
+ },
+ "c5de93fb:d0c8492e": {
+  "pt": "<emoji/Decide> Confirmar <emoji/Cancel> / <emoji/Start> Voltar ao jogo"
+ },
+ "c5de93fb:22e72fa9": {
+  "pt": "<emoji/Decide> Voltar à tela de título"
+ },
+ "c5de93fb:610eaa1e": {
+  "pt": "<emoji/Decide> Voltar à tela de título"
+ },
+ "c5de93fb:aac8d90f": {
+  "pt": "Deseja voltar à tela de título?"
+ },
+ "f0ec225d:a7a19679": {
+  "pt": "<emoji/Decide> Confirmar    Iniciar o jogo principal."
+ },
+ "f0ec225d:85561352": {
+  "pt": "Liberado ao cumprir certas condições."
+ },
+ "f0ec225d:3f4f0bb6": {
+  "pt": "<emoji/Decide> Confirmar    Enfrentar os chefes do jogo."
+ },
+ "f0ec225d:7d92f1c7": {
+  "pt": "<emoji/Decide> Confirmar    Mudar as configurações."
+ },
+ "ce3ff7ca:0-82": {
+  "pt": "Eu, derrotado por um demônio...\nQue humilhação completa.\nSou Alfred, um alquimista."
+ },
+ "ce3ff7ca:83-134": {
+  "pt": "Alquimista...\nVocês usam demônios para saciar\nseus desejos mundanos!"
+ },
+ "ce3ff7ca:135-263": {
+  "pt": "Toda conquista exige uma troca justa.\nÀs vezes, até usar demônios é necessário.\nVocê tem seus próprios objetivos, correto?\nMeu poder pode ser útil até para você."
+ },
+ "ce3ff7ca:264-358": {
+  "pt": "Sua existência me incomoda,\nmas suas habilidades têm valor.\nPor ora, deixarei sua cabeça no lugar."
+ },
+ "ce3ff7ca:359-380": {
+  "pt": "Alfred agora é seu aliado!"
+ },
+ "fc87cf73:0-62": {
+  "pt": "Obrigada por me salvar.\nFoi com o poder dos demônios que você\nselou aquela fera?"
+ },
+ "fc87cf73:63-140": {
+  "pt": "Você... é uma Vinculadora de Cristais.\nEsse poder invoca demônios à vontade!\nNão posso permitir isso!"
+ },
+ "fc87cf73:141-256": {
+  "pt": "Espere! É verdade, sou uma Vinculadora...\nMas jurei ser sempre justa\nao comandar este poder.\nEu me recuso a ser usada para o mal!"
+ },
+ "fc87cf73:257-302": {
+  "pt": "Então me prove essa determinação\nem combate!"
+ },
+ "fc87cf73:303-324": {
+  "pt": "Miriam agora é sua aliada!"
+ },
+ "14ec4a4a:0-52": {
+  "pt": "Maldito Vinculador de Cristais.\nVocê carrega o poder de muitos demônios..."
+ },
+ "14ec4a4a:53-182": {
+  "pt": "Muito perspicaz. Preciso do poder\ndos demônios para ter minha vingança.\nNeste momento, nossos objetivos coincidem.\nCooperar seria proveitoso para nós dois."
+ },
+ "14ec4a4a:183-226": {
+  "pt": "...Que seja.\nVou deixar você respirar, por enquanto."
+ },
+ "14ec4a4a:227-247": {
+  "pt": "Gebel agora é seu aliado!"
+ },
+ "000f0f5e:0-0": {
+  "pt": "FASE 01\nTentação do Luar"
+ },
+ "000f0f5e:1-1": {
+  "pt": "FASE 02\nInferno Gélido"
+ },
+ "000f0f5e:2-2": {
+  "pt": "FASE 03\nVazio Resplandecente"
+ },
+ "000f0f5e:3-3": {
+  "pt": "FASE 04\nBlasfêmia contra os Céus"
+ },
+ "000f0f5e:4-4": {
+  "pt": "FASE 05\nRasgar a Noite"
+ },
+ "000f0f5e:5-5": {
+  "pt": "FASE 06\nTragédia do Massacre"
+ },
+ "000f0f5e:6-6": {
+  "pt": "FASE 07\nProfanador de Tabus"
+ },
+ "000f0f5e:7-7": {
+  "pt": "FASE 08\nFender a Lua"
+ },
+ "000f0f5e:8-8": {
+  "pt": "FASE 08\nAmaldiçoar a Lua"
+ },
+ "000f0f5e:9-9": {
+  "pt": "FASE 09\nRéquiem da Lua Caída"
+ },
+ "3e73c006:1-1": {
+  "pt": "Hordas de demônios haviam tombado,\ne muitos sacrifícios foram feitos.\nEnfim, o grande mal foi destruído.\nPorém, em meio à batalha,\nZangetsu havia percebido algo.\nEste mundo e tudo nele eram obra\nda demônia Gremory, mostrados só a ele\npela Maldição da Lua...\nEnquanto o castelo ruía...\nEnquanto o mundo ruía...\nZangetsu refletiu...\nPor sua própria hesitação, não conseguiu\nmatar nem se aliar ao abominável alquimista\ne aos Vinculadores de Cristais.\nE, ao olhar para eles, que haviam\narriscado a vida para salvá-lo...\nEles lhe revelaram sua própria fraqueza.\nNaquele momento, algo\ndentro dele começou a mudar.\nAssim, pressentindo a batalha\nque viria, ele mergulhou outra vez\nnas trevas que se alastravam.\nFIM",
+  "alinhar": "centro"
+ },
+ "3e73c006:2-2": {
+  "pt": "O homem que nada desejava além do poder\nde erradicar os demônios passou\nseus últimos dias na mais profunda miséria.\nNão restou ninguém para lamentar aquele\ncujo coração foi dominado pelas trevas.\nZangetsu reinava agora como senhor das trevas.\nUma longa e terrível noite caiu sobre a terra.\nFINAL RUIM",
+  "alinhar": "centro"
+ },
+ "3e73c006:3-3": {
+  "pt": "Hordas de demônios haviam tombado,\ne enfim o grande mal foi destruído.\nGraças à luta deles,\na paz voltaria à terra.\nOs heróis se ergueram orgulhosos à luz do sol.\nLogo, cada um seguiria o próprio caminho.\nTerminada a batalha, Miriam desapareceu,\nvagando pelo mundo em busca\nde uma nova razão para viver.\nZangetsu matara o arquidemônio,\nmas seu coração ainda doía.\nEm meio à batalha, algo o inquietara.\nGremory, a demônia que derrotara,\nnão lhe parecia mais que uma sombra.\nEra quase certo que haveria outra noite\nfatídica em que a lâmina rubra de Zangetsu\nbrilharia ao luar.\nFIM",
+  "alinhar": "centro"
+ },
+ "3e73c006:4-4": {
+  "pt": "Hordas de demônios haviam tombado,\ne enfim o grande mal foi destruído.\nGraças à luta deles,\na paz voltaria à terra.\nOs heróis se ergueram orgulhosos à luz do sol.\nLogo, cada um seguiria o próprio caminho.\nVendo novas possibilidades na alquimia,\nAlfred partiu para reviver essa arte\ne buscar novas verdades.\nZangetsu matara o arquidemônio,\nmas seu coração ainda doía.\nEm meio à batalha, algo o inquietara.\nGremory, a demônia que derrotara,\nnão lhe parecia mais que uma sombra.\nEra quase certo que haveria outra noite\nfatídica em que a lâmina rubra de Zangetsu\nbrilharia ao luar.\nFIM",
+  "alinhar": "centro"
+ },
+ "3e73c006:5-5": {
+  "pt": "Hordas de demônios haviam tombado,\ne enfim o grande mal foi destruído.\nGraças à luta deles,\na paz voltaria à terra.\nOs heróis se ergueram orgulhosos à luz do sol.\nLogo, cada um seguiria o próprio caminho.\nContida a ameaça demoníaca, Gebel,\nagora repleto de poder demoníaco,\ndesapareceu outra vez no vazio.\nZangetsu matara o arquidemônio,\nmas seu coração ainda doía.\nEm meio à batalha, algo o inquietara.\nGremory, a demônia que derrotara,\nnão lhe parecia mais que uma sombra.\nEra quase certo que haveria outra noite\nfatídica em que a lâmina rubra de Zangetsu\nbrilharia ao luar.\nFIM",
+  "alinhar": "centro"
+ },
+ "3e73c006:6-6": {
+  "pt": "Hordas de demônios haviam tombado,\ne enfim o grande mal foi destruído.\nGraças à luta deles,\na paz voltaria à terra.\nOs heróis se ergueram orgulhosos à luz do sol.\nLogo, cada um seguiria o próprio caminho.\nTerminada a batalha, Miriam desapareceu,\nvagando pelo mundo em busca\nde uma nova razão para viver.\nVendo novas possibilidades na alquimia,\nAlfred partiu para reviver essa arte\ne buscar novas verdades.\nZangetsu matara o arquidemônio,\nmas seu coração ainda doía.\nEm meio à batalha, algo o inquietara.\nGremory, a demônia que derrotara,\nnão lhe parecia mais que uma sombra.\nEra quase certo que haveria outra noite\nfatídica em que a lâmina rubra de Zangetsu\nbrilharia ao luar.\nFIM",
+  "alinhar": "centro"
+ },
+ "3e73c006:7-7": {
+  "pt": "Hordas de demônios haviam tombado,\ne enfim o grande mal foi destruído.\nGraças à luta deles,\na paz voltaria à terra.\nOs heróis se ergueram orgulhosos à luz do sol.\nLogo, cada um seguiria o próprio caminho.\nTerminada a batalha, Miriam desapareceu,\nvagando pelo mundo em busca\nde uma nova razão para viver.\nContida a ameaça demoníaca, Gebel,\nagora repleto de poder demoníaco,\ndesapareceu outra vez no vazio.\nZangetsu matara o arquidemônio,\nmas seu coração ainda doía.\nEm meio à batalha, algo o inquietara.\nGremory, a demônia que derrotara,\nnão lhe parecia mais que uma sombra.\nEra quase certo que haveria outra noite\nfatídica em que a lâmina rubra de Zangetsu\nbrilharia ao luar.\nFIM",
+  "alinhar": "centro"
+ },
+ "3e73c006:8-8": {
+  "pt": "Hordas de demônios haviam tombado,\ne enfim o grande mal foi destruído.\nGraças à luta deles,\na paz voltaria à terra.\nOs heróis se ergueram orgulhosos à luz do sol.\nLogo, cada um seguiria o próprio caminho.\nVendo novas possibilidades na alquimia,\nAlfred partiu para reviver essa arte\ne buscar novas verdades.\nContida a ameaça demoníaca, Gebel,\nagora repleto de poder demoníaco,\ndesapareceu outra vez no vazio.\nZangetsu matara o arquidemônio,\nmas seu coração ainda doía.\nEm meio à batalha, algo o inquietara.\nGremory, a demônia que derrotara,\nnão lhe parecia mais que uma sombra.\nEra quase certo que haveria outra noite\nfatídica em que a lâmina rubra de Zangetsu\nbrilharia ao luar.\nFIM",
+  "alinhar": "centro"
+ },
+ "3e73c006:9-9": {
+  "pt": "Hordas de demônios haviam tombado,\ne enfim o grande mal foi destruído.\nGraças à sua luta,\na paz voltaria à terra.\nSob a luz radiante do dia,\numa tênue sombra ainda permanece.\nZangetsu matara o arquidemônio,\nmas seu coração ainda doía.\nEm meio à batalha, algo o inquietara.\nGremory, a demônia que derrotara,\nnão lhe parecia mais que uma sombra.\nEra quase certo que haveria outra noite\nfatídica em que a lâmina rubra de Zangetsu\nbrilharia ao luar.\nFIM",
+  "alinhar": "centro"
+ },
+ "3e73c006:10-10": {
+  "pt": "Zangetsu se espantou com os próprios atos.\nPor que motivo fizera aquilo?\nEle existia para matar demônios e se vingar,\nmas emoções há muito perdidas renasceram.\nPorém, o tempo para isso já havia passado.\nCom a consciência se afogando nas trevas,\nZangetsu só pôde rezar pela segurança deles...",
+  "alinhar": "centro"
+ },
+ "3e73c006:11-11": {
+  "pt": "E assim, para deter o novo imperador das trevas,\nos aliados de Zangetsu voltaram à batalha.\nTalvez precisem dar fim à vida do amigo,\nmas ainda poderão salvar sua alma...?\nCONTINUA",
+  "alinhar": "centro"
+ },
+ "3e73c006:12-12": {
+  "pt": "Assim, a nova era das trevas chegou ao fim.\nPorém, não terem salvado a vida do amigo\npesava muito em seus corações.\nNo fim, só tiveram poder\npara salvar sua alma.\nQue esta terra, e sua alma, encontrem a paz.",
+  "alinhar": "centro"
+ },
+ "3e73c006:13-13": {
+  "pt": "A alma de Zangetsu ficou para trás\ne foi conduzida ao além.",
+  "alinhar": "centro"
+ },
+ "3e73c006:14-14": {
+  "pt": "FIM ...?",
+  "alinhar": "centro"
+ },
+ "3e73c006:15-15": {
+  "pt": "''Cuidado!!''",
+  "alinhar": "centro"
+ },
+ "48fb4636:0-0": {
+  "pt": "Houve um homem que recebeu\ndos demônios a maldição da lua.\nEsse homem era Zangetsu.\nDe vestes carmesins e olhos como o fogo,\nele perseguia sem trégua os demônios que o\namaldiçoaram. De um abismo de trevas a outro,\nnada o deteria até que abatesse\no último demônio em seu caminho...\nCerta noite, ele sentiu a presença iminente\nde um grande demônio.\nJurou erradicar todos os demônios,\npor maior que fosse a ameaça.\nBanhado pelo luar, ele bradou ao sacar\na espada, que consumia as trevas\ncom seu aço maldito.\nNaquela noite, os demônios, ou a própria lua,\nsentiriam a fúria de sua lâmina.",
+  "alinhar": "centro"
+ },
+ "48fb4636:1-1": {
+  "pt": "Ao fim da jornada, Zangetsu protegeu\nseus aliados, mas sucumbiu às trevas.\nPara detê-lo, seus aliados\npartem em jornada mais uma vez.\nTalvez precisem tirar a vida do amigo,\nmas ainda poderão salvar sua alma...?",
+  "alinhar": "centro"
+ },
+ "eb9e8a78:0-0": {
+  "pt": "Houve um homem que recebeu\ndos demônios a maldição da lua.\nEsse homem era Zangetsu.\nDe vestes carmesins e olhos como o fogo,\nele perseguia sem trégua os demônios que o\namaldiçoaram. De um abismo de trevas a outro,\nnada o deteria até que abatesse\no último demônio em seu caminho...\nCerta noite, ele sentiu a presença iminente\nde um grande demônio.\nJurou erradicar todos os demônios,\npor maior que fosse a ameaça.\nBanhado pelo luar, ele bradou ao sacar\na espada, que consumia as trevas\ncom seu aço maldito.\nNaquela noite, os demônios, ou a própria lua,\nsentiriam a fúria de sua lâmina.",
+  "alinhar": "centro"
+ },
+ "eb9e8a78:1-1": {
+  "pt": "Ao fim da jornada, Zangetsu protegeu\nseus aliados, mas sucumbiu às trevas.\nPara detê-lo, seus aliados\npartem em jornada mais uma vez.\nTalvez precisem tirar a vida do amigo,\nmas ainda poderão salvar sua alma...?",
+  "alinhar": "centro"
+ },
+ "cf733726:0-0": {
+  "pt": "Parece que posso usar subarmas com o botão\n.\nPorém, isso consumiria\npontos de {ARMA}..."
+ },
+ "cf733726:1-1": {
+  "pt": "Se eu destruir as {lamparinas},\ntalvez encontre uma {poção mágica}\nque recupere meus pontos de ARMA."
+ },
+ "cf733726:2-2": {
+  "pt": "Também percebi que {lamparinas}\n{de cores diferentes} guardam\n{várias subarmas} que posso usar.\nMesmo assim, sigo fiel à espada..."
+ },
+ "cf733726:3-3": {
+  "pt": "Com novos aliados, parece que os botões\n{/}    permitem {trocar}\n{de lugar} com eles."
+ },
+ "cf733726:4-4": {
+  "pt": "Todos têm forças e fraquezas.\nSe eu usar bem meus aliados,\n{atravessarei terrenos impossíveis}.\nSempre que chegar a uma encruzilhada,\n{seguirei o menor caminho, sem falta!!!}"
+ },
+ "cf733726:5-5": {
+  "pt": "Se o caminho se dividir\ne eu não souber qual é o atalho,\n{seguirei os restos dos aventureiros mortos}\npara achar a direção certa."
+ },
+ "cf733726:6-6": {
+  "pt": "Cada aliado tem sua própria vitalidade.\n{Se a de um deles estiver baixa,}\né sábio {trocar de lugar depressa}."
+ },
+ "cf733726:7-7": {
+  "pt": "Cada tipo de subarma que surge\nao destruir as lamparinas\nparece {servir só a uma certa pessoa}.\nNinguém mais consegue nem pegá-la..."
+ },
+ "cf733726:8-8": {
+  "pt": "Jurei não confiar em ninguém\n{e lutei sozinho até aqui},\nmas parece que cheguei ao meu limite."
+ },
+ "cf733726:9-9": {
+  "pt": "Todos têm forças e fraquezas.\n{Seguir sozinho seria tolice.}\nSe eu tivesse um aliado de confiança..."
+ },
+ "cf733726:10-10": {
+  "pt": "Se eu encontrasse alguém assim,\ncom quem pudesse me aliar,\neu gritaria {''Vamos lutar juntos!''}\nPor mais poderosa que seja minha técnica,\n{ela não supera um companheiro fiel!!}"
+ },
+ "cf733726:11-11": {
+  "pt": "Ouvi dizer que {há um homem amaldiçoado}\n{a vagar contra o fluxo do tempo.}\nSe tal maldição existisse, até eu poderia\n{desafiar o passado e recomeçar}."
+ },
+ "cf733726:12-12": {
+  "pt": "Uma nova Arte da Alma despertou em você!",
+  "alinhar": "centro"
+ },
+ "cf733726:13-13": {
+  "pt": "Lua Crescente\nno ar",
+  "alinhar": [
+   "centro",
+   "esq"
+  ]
+ },
+ "cf733726:14-14": {
+  "pt": "Lua de Sangue\nno ar",
+  "alinhar": [
+   "centro",
+   "esq"
+  ]
+ },
+ "cf733726:15-15": {
+  "pt": "Lua Nova\nToque 2x numa direção ou aperte",
+  "alinhar": [
+   "centro",
+   "dir"
+  ]
+ },
+ "cf733726:16-16": {
+  "pt": "Golpe de Chicote\npara usar",
+  "alinhar": [
+   "centro",
+   "esq"
+  ]
+ },
+ "cf733726:17-17": {
+  "pt": "Salto Alto\npara usar",
+  "alinhar": [
+   "centro",
+   "esq"
+  ]
+ },
+ "cf733726:18-18": {
+  "pt": "Rasteira\n↓ +   para usar",
+  "alinhar": [
+   "centro",
+   "esq"
+  ]
+ },
+ "cf733726:19-19": {
+  "pt": "Bastão Demolidor\npara usar",
+  "alinhar": [
+   "centro",
+   "esq"
+  ]
+ },
+ "cf733726:20-20": {
+  "pt": "Usar Alquimia\npara usar\n(Gasta pontos de ARMA)",
+  "alinhar": [
+   "centro",
+   "esq",
+   "centro"
+  ]
+ },
+ "cf733726:21-21": {
+  "pt": "Invocar as Trevas\npara usar",
+  "alinhar": [
+   "centro",
+   "esq"
+  ]
+ },
+ "cf733726:22-22": {
+  "pt": "Metamorfose Imortal\npara usar\n(Gasta pontos de ARMA)",
+  "alinhar": [
+   "centro",
+   "esq",
+   "centro"
+  ]
+ },
+ "cf733726:23-23": {
+  "pt": "Sugar Sangue\ndurante a Metamorfose\n(Gasta pontos de ARMA)",
+  "alinhar": [
+   "centro",
+   "esq",
+   "centro"
+  ]
+ },
+ "cf733726:24-24": {
+  "pt": "Ascensão Veloz\n↑ +   durante a Metamorfose\n(Gasta pontos de ARMA)",
+  "alinhar": [
+   "centro",
+   "esq",
+   "centro"
+  ]
+ },
+ "cf733726:25-25": {
+  "pt": "Cancelar Metamorfose\ndurante a Metamorfose",
+  "alinhar": [
+   "centro",
+   "esq"
+  ]
+ },
+ "d065293b:14-14": {
+  "pt": "Ver."
+ },
+ "d065293b:15-15": {
+  "pt": "APERTE UM BOTÃO"
+ },
+ "d065293b:16-16": {
+  "pt": "INICIAR JOGO"
+ },
+ "d065293b:17-17": {
+  "pt": "SÓ CHEFES"
+ },
+ "d065293b:18-18": {
+  "pt": "OPÇÕES"
+ },
+ "d065293b:20-20": {
+  "pt": "©ArtPlay,Inc./ ©INTI CREATES CO.,LTD."
+ },
+ "d065293b:21-21": {
+  "pt": "CONTROLES"
+ },
+ "d065293b:22-22": {
+  "pt": "VIBRAÇÃO"
+ },
+ "d065293b:23-23": {
+  "pt": "HD Rumble"
+ },
+ "d065293b:24-24": {
+  "pt": "IDIOMA"
+ },
+ "d065293b:25-25": {
+  "pt": "TROCAR TRAJE"
+ },
+ "d065293b:26-26": {
+  "pt": "ESCOLHER SAVE"
+ },
+ "d065293b:27-27": {
+  "pt": "PAUSA"
+ },
+ "d065293b:28-28": {
+  "pt": "MALDIÇÃO DA LUA"
+ },
+ "d065293b:29-29": {
+  "pt": "FIM DE JOGO"
+ },
+ "d065293b:30-30": {
+  "pt": "ZANGETSU"
+ },
+ "d065293b:31-31": {
+  "pt": "MIRIAM"
+ },
+ "d065293b:32-32": {
+  "pt": "ALFRED"
+ },
+ "d065293b:33-33": {
+  "pt": "GEBEL"
+ },
+ "d065293b:34-34": {
+  "pt": "VIDA"
+ },
+ "d065293b:35-35": {
+  "pt": "VIDAS"
+ },
+ "d065293b:36-36": {
+  "pt": "PONTOS"
+ },
+ "d065293b:37-37": {
+  "pt": "ARMA"
+ },
+ "d065293b:38-38": {
+  "pt": "COPIAR"
+ },
+ "d065293b:39-39": {
+  "pt": "APAGAR"
+ },
+ "d065293b:40-40": {
+  "pt": "FASE"
+ },
+ "d065293b:41-41": {
+  "pt": "NORMAL"
+ },
+ "d065293b:42-42": {
+  "pt": "PESADELO"
+ },
+ "d065293b:43-43": {
+  "pt": "SUPREMO"
+ },
+ "d065293b:44-44": {
+  "pt": "MODO"
+ },
+ "d065293b:45-45": {
+  "pt": "CASUAL"
+ },
+ "d065293b:46-46": {
+  "pt": "VETERANO"
+ },
+ "d065293b:47-47": {
+  "pt": "ESTILO"
+ },
+ "d065293b:48-48": {
+  "pt": "TEMPO"
+ },
+ "d065293b:49-49": {
+  "pt": "VAZIO"
+ },
+ "d065293b:50-50": {
+  "pt": "FIM"
+ },
+ "d065293b:51-51": {
+  "pt": "SAIR DO JOGO"
+ },
+ "d065293b:52-52": {
+  "pt": "CONTINUAR"
+ },
+ "d065293b:53-53": {
+  "pt": "MUDAR ESTILO"
+ },
+ "d065293b:54-54": {
+  "pt": "MOVER"
+ },
+ "d065293b:55-55": {
+  "pt": "ATACAR"
+ },
+ "d065293b:56-56": {
+  "pt": "SUBARMA"
+ },
+ "d065293b:57-57": {
+  "pt": "PULAR"
+ },
+ "d065293b:58-58": {
+  "pt": "AVANÇO"
+ },
+ "d065293b:59-59": {
+  "pt": "PERSONAGEM SEGUINTE"
+ },
+ "d065293b:60-60": {
+  "pt": "PERSONAGEM ANTERIOR"
+ },
+ "d065293b:61-61": {
+  "pt": "COMANDO SUBARMA"
+ },
+ "d065293b:62-62": {
+  "pt": "COMANDO AVANÇO"
+ },
+ "d065293b:64-64": {
+  "pt": "·+ATACAR"
+ },
+ "d065293b:65-65": {
+  "pt": "·+PULAR"
+ },
+ "d065293b:66-66": {
+  "pt": "COR 1"
+ },
+ "d065293b:67-67": {
+  "pt": "COR 2"
+ },
+ "d065293b:68-68": {
+  "pt": "COR 3"
+ },
+ "d065293b:69-69": {
+  "pt": "SIM"
+ },
+ "d065293b:70-70": {
+  "pt": "NÃO"
+ },
+ "d065293b:71-71": {
+  "pt": "SIM"
+ },
+ "d065293b:72-72": {
+  "pt": "NÃO"
+ },
+ "d065293b:73-73": {
+  "pt": "JAPONÊS"
+ },
+ "d065293b:74-74": {
+  "pt": "PORTUGUÊS"
+ },
+ "d065293b:75-75": {
+  "pt": "CARREGANDO"
+ },
+ "d065293b:76-76": {
+  "pt": "CARREGANDO"
+ },
+ "d065293b:77-77": {
+  "pt": "CARREGANDO"
+ },
+ "d065293b:78-78": {
+  "pt": "CARREGANDO"
+ },
+ "d065293b:79-79": {
+  "pt": "CARREGANDO"
+ },
+ "d065293b:80-80": {
+  "pt": "CARREGANDO"
+ },
+ "d065293b:81-81": {
+  "pt": "CARREGANDO"
+ },
+ "d065293b:82-82": {
+  "pt": "CARREGANDO"
+ },
+ "d065293b:83-83": {
+  "pt": "CARREGANDO"
+ },
+ "d065293b:84-84": {
+  "pt": "CARREGANDO"
+ },
+ "d065293b:85-85": {
+  "pt": "CARREGANDO"
+ },
+ "d065293b:86-86": {
+  "pt": "CARREGANDO"
+ },
+ "d065293b:87-87": {
+  "pt": "CARREGADO"
+ },
+ "d065293b:88-88": {
+  "pt": "SALVANDO"
+ },
+ "d065293b:89-89": {
+  "pt": "SALVANDO"
+ },
+ "d065293b:90-90": {
+  "pt": "SALVANDO"
+ },
+ "d065293b:91-91": {
+  "pt": "SALVANDO"
+ },
+ "d065293b:92-92": {
+  "pt": "SALVANDO"
+ },
+ "d065293b:93-93": {
+  "pt": "SALVANDO"
+ },
+ "d065293b:94-94": {
+  "pt": "SALVANDO"
+ },
+ "d065293b:95-95": {
+  "pt": "SALVANDO"
+ },
+ "d065293b:96-96": {
+  "pt": "SALVANDO"
+ },
+ "d065293b:97-97": {
+  "pt": "SALVANDO"
+ },
+ "d065293b:98-98": {
+  "pt": "SALVANDO"
+ },
+ "d065293b:99-99": {
+  "pt": "SALVANDO"
+ },
+ "d065293b:100-100": {
+  "pt": "SALVO"
+ },
+ "d065293b:101-101": {
+  "pt": "CONFIG. BOTÕES"
+ },
+ "f9cf9391:14-14": {
+  "pt": "Ver."
+ },
+ "f9cf9391:15-15": {
+  "pt": "APERTE UM BOTÃO"
+ },
+ "f9cf9391:16-16": {
+  "pt": "INICIAR JOGO"
+ },
+ "f9cf9391:17-17": {
+  "pt": "SÓ CHEFES"
+ },
+ "f9cf9391:18-18": {
+  "pt": "OPÇÕES"
+ },
+ "f9cf9391:20-20": {
+  "pt": "©ArtPlay,Inc./ ©INTI CREATES CO.,LTD."
+ },
+ "f9cf9391:21-21": {
+  "pt": "CONTROLES"
+ },
+ "f9cf9391:22-22": {
+  "pt": "VIBRAÇÃO"
+ },
+ "f9cf9391:23-23": {
+  "pt": "HD Rumble"
+ },
+ "f9cf9391:24-24": {
+  "pt": "IDIOMA"
+ },
+ "f9cf9391:25-25": {
+  "pt": "TROCAR TRAJE"
+ },
+ "f9cf9391:26-26": {
+  "pt": "ESCOLHER SAVE"
+ },
+ "f9cf9391:27-27": {
+  "pt": "PAUSA"
+ },
+ "f9cf9391:28-28": {
+  "pt": "MALDIÇÃO DA LUA"
+ },
+ "f9cf9391:29-29": {
+  "pt": "FIM DE JOGO"
+ },
+ "f9cf9391:30-30": {
+  "pt": "ZANGETSU"
+ },
+ "f9cf9391:31-31": {
+  "pt": "MIRIAM"
+ },
+ "f9cf9391:32-32": {
+  "pt": "ALFRED"
+ },
+ "f9cf9391:33-33": {
+  "pt": "GEBEL"
+ },
+ "f9cf9391:34-34": {
+  "pt": "VIDA"
+ },
+ "f9cf9391:35-35": {
+  "pt": "VIDAS"
+ },
+ "f9cf9391:36-36": {
+  "pt": "PONTOS"
+ },
+ "f9cf9391:37-37": {
+  "pt": "ARMA"
+ },
+ "f9cf9391:38-38": {
+  "pt": "COPIAR"
+ },
+ "f9cf9391:39-39": {
+  "pt": "APAGAR"
+ },
+ "f9cf9391:40-40": {
+  "pt": "FASE"
+ },
+ "f9cf9391:41-41": {
+  "pt": "NORMAL"
+ },
+ "f9cf9391:42-42": {
+  "pt": "PESADELO"
+ },
+ "f9cf9391:43-43": {
+  "pt": "SUPREMO"
+ },
+ "f9cf9391:44-44": {
+  "pt": "MODO"
+ },
+ "f9cf9391:45-45": {
+  "pt": "CASUAL"
+ },
+ "f9cf9391:46-46": {
+  "pt": "VETERANO"
+ },
+ "f9cf9391:47-47": {
+  "pt": "ESTILO"
+ },
+ "f9cf9391:48-48": {
+  "pt": "TEMPO"
+ },
+ "f9cf9391:49-49": {
+  "pt": "VAZIO"
+ },
+ "f9cf9391:50-50": {
+  "pt": "FIM"
+ },
+ "f9cf9391:51-51": {
+  "pt": "SAIR DO JOGO"
+ },
+ "f9cf9391:52-52": {
+  "pt": "CONTINUAR"
+ },
+ "f9cf9391:53-53": {
+  "pt": "MUDAR ESTILO"
+ },
+ "f9cf9391:54-54": {
+  "pt": "MOVER"
+ },
+ "f9cf9391:55-55": {
+  "pt": "ATACAR"
+ },
+ "f9cf9391:56-56": {
+  "pt": "SUBARMA"
+ },
+ "f9cf9391:57-57": {
+  "pt": "PULAR"
+ },
+ "f9cf9391:58-58": {
+  "pt": "AVANÇO"
+ },
+ "f9cf9391:59-59": {
+  "pt": "PERSONAGEM SEGUINTE"
+ },
+ "f9cf9391:60-60": {
+  "pt": "PERSONAGEM ANTERIOR"
+ },
+ "f9cf9391:61-61": {
+  "pt": "COMANDO SUBARMA"
+ },
+ "f9cf9391:62-62": {
+  "pt": "COMANDO AVANÇO"
+ },
+ "f9cf9391:64-64": {
+  "pt": "·+ATACAR"
+ },
+ "f9cf9391:65-65": {
+  "pt": "·+PULAR"
+ },
+ "f9cf9391:66-66": {
+  "pt": "COR 1"
+ },
+ "f9cf9391:67-67": {
+  "pt": "COR 2"
+ },
+ "f9cf9391:68-68": {
+  "pt": "COR 3"
+ },
+ "f9cf9391:69-69": {
+  "pt": "SIM"
+ },
+ "f9cf9391:70-70": {
+  "pt": "NÃO"
+ },
+ "f9cf9391:71-71": {
+  "pt": "SIM"
+ },
+ "f9cf9391:72-72": {
+  "pt": "NÃO"
+ },
+ "f9cf9391:73-73": {
+  "pt": "JAPONÊS"
+ },
+ "f9cf9391:74-74": {
+  "pt": "PORTUGUÊS"
+ },
+ "f9cf9391:75-75": {
+  "pt": "CARREGANDO"
+ },
+ "f9cf9391:76-76": {
+  "pt": "CARREGANDO"
+ },
+ "f9cf9391:77-77": {
+  "pt": "CARREGANDO"
+ },
+ "f9cf9391:78-78": {
+  "pt": "CARREGANDO"
+ },
+ "f9cf9391:79-79": {
+  "pt": "CARREGANDO"
+ },
+ "f9cf9391:80-80": {
+  "pt": "CARREGANDO"
+ },
+ "f9cf9391:81-81": {
+  "pt": "CARREGANDO"
+ },
+ "f9cf9391:82-82": {
+  "pt": "CARREGANDO"
+ },
+ "f9cf9391:83-83": {
+  "pt": "CARREGANDO"
+ },
+ "f9cf9391:84-84": {
+  "pt": "CARREGANDO"
+ },
+ "f9cf9391:85-85": {
+  "pt": "CARREGANDO"
+ },
+ "f9cf9391:86-86": {
+  "pt": "CARREGANDO"
+ },
+ "f9cf9391:87-87": {
+  "pt": "CARREGADO"
+ },
+ "f9cf9391:88-88": {
+  "pt": "SALVANDO"
+ },
+ "f9cf9391:89-89": {
+  "pt": "SALVANDO"
+ },
+ "f9cf9391:90-90": {
+  "pt": "SALVANDO"
+ },
+ "f9cf9391:91-91": {
+  "pt": "SALVANDO"
+ },
+ "f9cf9391:92-92": {
+  "pt": "SALVANDO"
+ },
+ "f9cf9391:93-93": {
+  "pt": "SALVANDO"
+ },
+ "f9cf9391:94-94": {
+  "pt": "SALVANDO"
+ },
+ "f9cf9391:95-95": {
+  "pt": "SALVANDO"
+ },
+ "f9cf9391:96-96": {
+  "pt": "SALVANDO"
+ },
+ "f9cf9391:97-97": {
+  "pt": "SALVANDO"
+ },
+ "f9cf9391:98-98": {
+  "pt": "SALVANDO"
+ },
+ "f9cf9391:99-99": {
+  "pt": "SALVANDO"
+ },
+ "f9cf9391:100-100": {
+  "pt": "SALVO"
+ },
+ "f9cf9391:101-101": {
+  "pt": "CONFIG. BOTÕES"
+ },
+ "f9cf9391:102-102": {
+  "pt": "Trial version"
+ },
+ "f9cf9391:103-103": {
+  "pt": "ESCOLHER FASE"
+ },
+ "f9cf9391:104-104": {
+  "pt": "CIMA"
+ },
+ "f9cf9391:105-105": {
+  "pt": "BAIXO"
+ },
+ "f9cf9391:106-106": {
+  "pt": "DIREITA"
+ },
+ "f9cf9391:107-107": {
+  "pt": "ESQUERDA"
+ },
+ "f9cf9391:112-112": {
+  "pt": "RESOLUÇÃO"
+ },
+ "f9cf9391:113-113": {
+  "pt": "MODO DE TELA"
+ },
+ "f9cf9391:118-118": {
+  "pt": "TELA CHEIA"
+ },
+ "f9cf9391:119-119": {
+  "pt": "JANELA"
+ },
+ "f9cf9391:120-120": {
+  "pt": "SAIR DO JOGO"
+ },
+ "f9cf9391:121-121": {
+  "pt": "CONTROLE"
+ },
+ "f9cf9391:122-122": {
+  "pt": "TECLADO"
+ },
+ "f9cf9391:123-123": {
+  "pt": "TECLADO  &  MOUSE"
+ },
+ "f9cf9391:124-124": {
+  "pt": "btn01"
+ },
+ "f9cf9391:125-125": {
+  "pt": "btn02"
+ },
+ "f9cf9391:126-126": {
+  "pt": "btn03"
+ },
+ "f9cf9391:127-127": {
+  "pt": "btn04"
+ },
+ "f9cf9391:128-128": {
+  "pt": "btn05"
+ },
+ "f9cf9391:129-129": {
+  "pt": "btn06"
+ },
+ "f9cf9391:130-130": {
+  "pt": "btn07"
+ },
+ "f9cf9391:131-131": {
+  "pt": "btn08"
+ },
+ "f9cf9391:132-132": {
+  "pt": "btn09"
+ },
+ "f9cf9391:133-133": {
+  "pt": "btn10"
+ },
+ "f9cf9391:134-134": {
+  "pt": "btn11"
+ },
+ "f9cf9391:135-135": {
+  "pt": "btn12"
+ },
+ "f9cf9391:136-136": {
+  "pt": "ESPAÇO"
+ },
+ "f9cf9391:137-137": {
+  "pt": "ENTER"
+ },
+ "f9cf9391:138-138": {
+  "pt": "ESC"
+ },
+ "f9cf9391:139-139": {
+  "pt": "SHIFT"
+ },
+ "f9cf9391:140-140": {
+  "pt": "TAB"
+ },
+ "f9cf9391:141-141": {
+  "pt": "CTRL"
+ },
+ "f9cf9391:142-142": {
+  "pt": "ALT"
+ },
+ "f9cf9391:143-143": {
+  "pt": "BS"
+ },
+ "f9cf9391:144-144": {
+  "pt": "MOUSE01"
+ },
+ "f9cf9391:145-145": {
+  "pt": "MOUSE02"
+ },
+ "f9cf9391:146-146": {
+  "pt": "MOUSE03"
+ },
+ "f9cf9391:147-147": {
+  "pt": "MOUSE04"
+ },
+ "f9cf9391:148-148": {
+  "pt": "MOUSE05"
+ },
+ "f9cf9391:149-149": {
+  "pt": "CONFIRMAR"
+ },
+ "f9cf9391:150-150": {
+  "pt": "CANCELAR"
+ },
+ "f9cf9391:151-151": {
+  "pt": "AJUSTAR CONTROLES"
+ }
+}

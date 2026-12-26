@@ -1,0 +1,16 @@
+# Ao subir uma marca vX.Y, publica os arquivos da pasta pacote/ como versão.
+name: versao
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cd pacote && sha256sum -c SHA256SUMS.txt
+      - run: gh release create "$GITHUB_REF_NAME" pacote/* --title "Tradução PT-BR ${GITHUB_REF_NAME#v}" --notes-file NOVIDADES.md
+        env:
+          GH_TOKEN: ${{ github.token }}

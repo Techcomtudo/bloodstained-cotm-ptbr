@@ -1,0 +1,2 @@
+9f7f0ffb68f20e4adf582f6221c067abc393e4f5ded73da337761e92ef091210  bloodstained-cotm-ptbr-1.2-linux.tar.gz
+9e213d5a99864a1c6f28eeb2e31abec6c7123bf5f1910ac624fe78e48746003c  bloodstained-cotm-ptbr-1.2-windows.zip

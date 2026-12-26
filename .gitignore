@@ -1,0 +1,7 @@
+# nada do jogo sobe
+jogos/*/original/
+jogos/*/build/
+jogos/*/pacote/
+jogos/*/imagens/
+jogos/*/textos/textos.json
+__pycache__/
